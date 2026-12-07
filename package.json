@@ -4,7 +4,7 @@
   "private": true,
   "repository": "git@github.com:junian/create-with-markdown.git",
   "author": "Junian Triajianto <author@junian.dev>",
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.26.0",
   "type": "module",
   "engines": {
     "node": "26.x"
