@@ -11,7 +11,7 @@
         <ULink
           raw
           class="block size-full"
-          :to="`/edit/${props.resume.id}`"
+          :to="`/documents/${props.resume.id}`"
         >
           <ResumeRender
             :id="resume.id"

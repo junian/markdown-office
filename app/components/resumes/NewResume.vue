@@ -21,6 +21,6 @@ const localePath = useLocalePath()
 
 const newAndSwitch = async () => {
   const id = await newResume()
-  router.push(localePath(`/edit/${id}`))
+  router.push(localePath(`/documents/${id}`))
 }
 </script>

@@ -11,6 +11,7 @@ This changelog summarizes the project from its initial commit through the latest
 ### December 7 — Documents route
 
 - Moved the document list from `/resumes` to `/documents`, including localized routes such as `/id/documents`, and updated the sidebar and home page links.
+- Moved the document editor from `/edit/<id>` to `/documents/<id>` and updated the document cards and new-document navigation.
 
 ### November 19 — Presentation slides with Marp
 
