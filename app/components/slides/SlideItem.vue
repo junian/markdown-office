@@ -5,7 +5,7 @@
         raw
         class="slide-card"
         :class="`slide-card--${slide.theme}`"
-        :to="`/slides/${slide.id}`"
+        :to="`/presentations/${slide.id}`"
       >
         <span class="slide-card-badge">MARP</span>
         <span class="slide-card-title">{{ slide.name }}</span>

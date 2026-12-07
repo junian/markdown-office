@@ -176,7 +176,7 @@ onMounted(async () => {
   const item = storage?.[slideId.value]
 
   if (!item) {
-    await navigateTo(localePath('/slides'))
+    await navigateTo(localePath('/presentations'))
     return
   }
 

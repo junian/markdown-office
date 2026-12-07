@@ -158,7 +158,7 @@ const navItems = computed<NavigationMenuItem[][]>(() => [
     {
       label: t('slides.my_slides'),
       icon: 'i-material-symbols:slideshow',
-      to: '/slides',
+      to: '/presentations',
     },
     {
       label: t('images.my_images'),

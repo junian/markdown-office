@@ -4,6 +4,10 @@ This changelog summarizes the project from its initial commit through the latest
 
 ## 2026
 
+### December 7 — Presentations route
+
+- Moved slide decks from `/slides` to `/presentations`, including `/presentations/<id>` and localized routes, and updated the sidebar, home page, deck cards, and new-deck navigation.
+
 ### December 7 — Documents route
 
 - Moved the document list from `/resumes` to `/documents`, including localized routes such as `/id/documents`, and updated the sidebar and home page links.

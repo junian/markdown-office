@@ -26,6 +26,6 @@ const localePath = useLocalePath()
 
 const newAndSwitch = async () => {
   const id = await createSlide()
-  router.push(localePath(`/slides/${id}`))
+  router.push(localePath(`/presentations/${id}`))
 }
 </script>
