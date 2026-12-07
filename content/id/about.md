@@ -1,28 +1,28 @@
 ---
 title: Tentang
-description: Pelajari lebih lanjut tentang With Markdown — editor dokumen Markdown lokal-first dan open source.
+description: Pelajari lebih lanjut tentang Office with Markdown — editor dokumen Markdown lokal-first dan open source.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Selamat datang di **With Markdown** — cara yang lebih sederhana untuk menulis dokumen apa pun.
+Selamat datang di **Office with Markdown** — cara yang lebih sederhana untuk menulis dokumen apa pun.
 Kami percaya menulis harus sederhana, kuat, dan privat. Karena itu kami membangun
 editor ini di atas Markdown, agar Anda bisa fokus pada kata-kata alih-alih berkutat dengan bilah alat.
 
-## Mengapa With Markdown?
+## Mengapa Office with Markdown?
 
-Sebagian besar pengolah kata menyembunyikan konten Anda di dalam format file proprietary. With Markdown
+Sebagian besar pengolah kata menyembunyikan konten Anda di dalam format file proprietary. Office with Markdown
 menjaga karya Anda tetap berupa teks biasa yang dapat Anda baca, edit, dan bawa ke mana saja.
 
-With Markdown dirancang sebagai **aplikasi local-first**, artinya dokumen, gambar, dan semua data pribadi Anda
+Office with Markdown dirancang sebagai **aplikasi local-first**, artinya dokumen, gambar, dan semua data pribadi Anda
 tetap berada di tempat yang seharusnya — di perangkat Anda. Tanpa penyimpanan cloud,
 tanpa penambangan data, dan konten Anda tidak pernah dikirimkan. Hanya Anda dan tulisan Anda.
 
 Baik Anda menulis buku, makalah akademik, resume, atau catatan rapat,
-With Markdown memberi Anda halaman nyata untuk menulis dan file ekspor yang rapi saat selesai.
+Office with Markdown memberi Anda halaman nyata untuk menulis dan file ekspor yang rapi saat selesai.
 
 ## Fitur Unggulan
 
-Jangan salah sangka karena kesederhanaannya — With Markdown memiliki fitur yang Anda harapkan
+Jangan salah sangka karena kesederhanaannya — Office with Markdown memiliki fitur yang Anda harapkan
 dari pengolah kata lengkap:
 
 - **Dokumen Apa Pun** — Tulis buku, makalah, resume, laporan, dan catatan di editor yang sama
@@ -44,7 +44,7 @@ Kami sangat serius soal privasi Anda. Berikut cara kami melindungi data Anda:
 - **Tanpa Akun** — Mulai menulis segera tanpa pendaftaran atau login
 - **Tanpa Pengumpulan Data (Dokumen)** — Konten dokumen dan gambar Anda tidak pernah dikumpulkan atau dikirimkan
 - **Open Source** — Kode sepenuhnya transparan yang dapat Anda audit dan kontribusikan
-- **Data Anda Milik Anda** — Ekspor dan cadangkan dokumen kapan saja, kendali penuh selalu ada di tangan Anda
+- **Data Anda Milik Anda** — Ekspor dokumen kapan saja, kendali penuh selalu ada di tangan Anda
 
 ## Kredit & Penghargaan
 

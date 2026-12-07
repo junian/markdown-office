@@ -29,22 +29,7 @@
             />
             <h2>{{ $t("settings.defaults.title") }}</h2>
           </div>
-          <div class="grid gap-4 sm:grid-cols-2">
-            <div>
-              <label
-                class="field-label"
-                for="default-full-name"
-              >
-                {{ $t("settings.defaults.name") }}
-              </label>
-              <UInput
-                id="default-full-name"
-                v-model="defaultFullName"
-                class="w-full"
-                :placeholder="$t('settings.defaults.name_placeholder')"
-                @update:model-value="setDefaultFullName"
-              />
-            </div>
+          <div class="grid gap-4 sm:max-w-xs">
             <div>
               <label
                 class="field-label"
@@ -262,38 +247,6 @@
           </div>
         </section>
 
-        <section class="settings-card md:col-span-2">
-          <div class="settings-card-heading">
-            <UIcon
-              name="i-mdi:svg"
-              class="text-xl"
-            />
-            <h2>{{ $t("settings.svg_icons") }}</h2>
-          </div>
-          <p class="storage-description">
-            {{ $t("settings.svg_icons_description") }}
-          </p>
-
-          <div class="svg-cache-overview">
-            <div class="svg-cache-stat">
-              <dt>{{ $t("settings.cached_icons") }}</dt>
-              <dd>{{ cachedSvgCount }}</dd>
-            </div>
-            <UButton
-              type="button"
-              variant="outline"
-              color="error"
-              class="flex-none"
-              icon="i-mdi:trash-can-outline"
-              :loading="isClearingSvgCache"
-              :disabled="cachedSvgCount === 0 || isClearingSvgCache"
-              @click="clearSvgCache"
-            >
-              {{ $t("settings.clear_svg_cache") }}
-            </UButton>
-          </div>
-        </section>
-
         <section class="settings-card danger-card md:col-span-2">
           <div class="settings-card-heading danger-heading">
             <UIcon
@@ -364,17 +317,12 @@
 <script lang="ts" setup>
 import { siteConfig } from '~~/configs/siteConfig'
 import {
-  getDefaultFullName,
-  setDefaultFullName,
   getDefaultPaperSize,
   setDefaultPaperSize,
   DEFAULT_FULL_NAME_STORAGE_KEY,
   DEFAULT_PAPER_SIZE_STORAGE_KEY,
 } from '~/utils/defaultSettings'
-import {
-  clearIconifySvgCache,
-  getCachedSvgCount,
-} from '~/utils/iconifySvg'
+import { clearIconifySvgCache } from '~/utils/iconifySvg'
 import { PAPER } from '~/utils/constants/data'
 import type { PaperType } from '~/types'
 
@@ -417,8 +365,6 @@ const resumeCount = ref(0)
 const slideCount = ref(0)
 const imageCount = ref(0)
 const isRefreshingStorage = ref(false)
-const cachedSvgCount = ref(0)
-const isClearingSvgCache = ref(false)
 const storagePercent = computed(() =>
   storageQuota.value ? Math.min(100, (storageUsage.value / storageQuota.value) * 100) : 0,
 )
@@ -426,7 +372,6 @@ const deleteConfirmation = ref('')
 const isErasing = ref(false)
 const minimapEnabled = ref(true)
 const lineNumbersEnabled = ref(true)
-const defaultFullName = ref('')
 const defaultPaperSize = ref<PaperType>('A4')
 const paperItems = Object.keys(PAPER).map(paper => ({
   label: paper,
@@ -503,26 +448,11 @@ const refreshStorageEstimate = async () => {
   }
 }
 
-const refreshSvgCacheCount = async () => {
-  cachedSvgCount.value = await getCachedSvgCount()
-}
-
-const clearSvgCache = async () => {
-  if (isClearingSvgCache.value) return
-
-  isClearingSvgCache.value = true
-  await clearIconifySvgCache()
-  cachedSvgCount.value = 0
-  isClearingSvgCache.value = false
-}
-
 onMounted(async () => {
   minimapEnabled.value = getEditorMinimapEnabled()
   lineNumbersEnabled.value = getEditorLineNumbersEnabled()
-  defaultFullName.value = getDefaultFullName()
   defaultPaperSize.value = getDefaultPaperSize() as PaperType
   await refreshStorageEstimate()
-  await refreshSvgCacheCount()
 })
 
 useHead({ title: () => `${t('settings.title')} — ${siteConfig.name}` })

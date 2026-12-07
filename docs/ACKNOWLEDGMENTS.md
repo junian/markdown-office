@@ -1,6 +1,6 @@
 # Acknowledgments
 
-[**With Markdown**][with-markdown] stands on the shoulders of a lot of open-source works. This file credits the projects whose code, assets, or designs are included in or adapted by this repository, and notes their licenses.
+[**Office with Markdown**][with-markdown] stands on the shoulders of a lot of open-source works. This file credits the projects whose code, assets, or designs are included in or adapted by this repository, and notes their licenses.
 
 If you believe something here is mis-attributed or missing, please open an issue — it will be corrected promptly.
 
@@ -37,4 +37,4 @@ Built with:
 
 …and the other open-source packages listed in [`package.json`](../package.json).
 
-[with-markdown]: <https://withmarkdown.com/> "With Markdown — Write anything in Markdown"
+[with-markdown]: <https://withmarkdown.com/> "Office with Markdown — Write anything in Markdown"

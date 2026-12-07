@@ -130,7 +130,7 @@ const externalLinks = computed(() => [
     coffee: true,
   },
   {
-    href: 'https://github.com/junian/create-with-markdown/',
+    href: 'https://github.com/junian/markdown-office',
     rel: 'nofollow noopener',
     icon: 'i-tabler:brand-github',
     label: 'GitHub',

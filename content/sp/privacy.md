@@ -1,10 +1,10 @@
 ---
 title: Política de Privacidad
-description: Conoce cómo With Markdown protege tus datos — almacenamiento local-first, analítica y prácticas de uso compartido.
+description: Conoce cómo Office with Markdown protege tus datos — almacenamiento local-first, analítica y prácticas de uso compartido.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-With Markdown está diseñado como una **aplicación local-first**.
+Office with Markdown está diseñado como una **aplicación local-first**.
 Puedes crear y gestionar tus documentos sin crear una cuenta ni
 enviar tu contenido personal a un servidor de la aplicación.
 
@@ -17,7 +17,7 @@ nuestros servidores.
 
 Como los datos son locales a tu navegador, borrar los datos del sitio, usar
 otro navegador o dispositivo, o eliminar el perfil del navegador puede hacer que
-dejen de estar disponibles. Usa las funciones de exportación y respaldo para conservar copias
+dejen de estar disponibles. Usa las funciones de exportación para conservar copias
 de la información que no quieras perder.
 
 ## Analítica

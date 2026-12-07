@@ -22,7 +22,6 @@
             </p>
           </div>
         </div>
-        <SlideFileOptions @update="loadSlides" />
       </div>
 
       <div class="grid justify-between gap-x-3 gap-y-8 grid-cols-[repeat(auto-fill,18rem)]">

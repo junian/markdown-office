@@ -1,11 +1,7 @@
 import * as localForage from 'localforage'
-import { downloadFile, uploadFile, copy, isClient, storageToList } from '~/libs/utils'
+import { copy, isClient, storageToList } from '~/libs/utils'
 import { DEFAULT_STYLES, DEFAULT_NAME, DEFAULT_MD_CONTENT, DEFAULT_CSS_CONTENT } from '.'
-import {
-  getDefaultFullName,
-  getDefaultPaperSize,
-} from './defaultSettings'
-import { isValidResume } from '~/utils/resumeValidation'
+import { getDefaultPaperSize } from './defaultSettings'
 import type { ResumeStorage, ResumeStorageItem, ResumeStyles, PaperType } from '~/types'
 
 const MARKDOWN_RESUME_KEY = 'MARKDOWN_RESUME_data'
@@ -104,14 +100,8 @@ export const saveCurrentResume = (showToast = true) => {
  */
 export const newResume = async () => {
   const id = new Date().getTime().toString() // generate a new id
-  const defaultFullName = getDefaultFullName()
-  // Determine resume name and markdown name
-  const resumeName = defaultFullName.trim()
-    ? `${defaultFullName.trim()} Document`
-    : DEFAULT_NAME
-  const markdownNameToUse = defaultFullName.trim() || 'Firstname Lastname'
-  // Replace the default name in markdown
-  const markdown = DEFAULT_MD_CONTENT.replace('# Firstname Lastname', `# ${markdownNameToUse}`)
+  const resumeName = DEFAULT_NAME
+  const markdown = DEFAULT_MD_CONTENT
   const styles = { ...DEFAULT_STYLES, paper: getDefaultPaperSize() as PaperType }
 
   const resume = {
@@ -128,46 +118,6 @@ export const newResume = async () => {
   toast.new()
 
   return id
-}
-
-/**
- * Download data for all resumes to a .json file
- */
-export const saveResumesToLocal = async () => {
-  const storage = (await getStorage()) || {}
-  downloadFile('with-markdown-data.json', JSON.stringify(storage))
-}
-
-/**
- * Import resumes from a local .json file
- *
- * @param callback A callback function to be excuted after importing finished
- */
-export const importResumesFromLocal = async (callback?: () => void) => {
-  const toast = useAppToast()
-
-  const storage = (await getStorage()) || {}
-
-  const merge = async (content: string) => {
-    const data = JSON.parse(content) as ResumeStorage
-
-    if (!Object.values(data).every(isValidResume)) {
-      toast.import(false)
-      return
-    }
-
-    const newStorage = {
-      ...storage,
-      ...data,
-    }
-
-    await localForage.setItem(MARKDOWN_RESUME_KEY, newStorage)
-    toast.import(true)
-
-    if (callback) callback()
-  }
-
-  uploadFile(merge, '.json')
 }
 
 export const deleteResume = async (id: string) => {

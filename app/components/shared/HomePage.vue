@@ -11,7 +11,7 @@
           </span>
         </div>
         <h1 class="text-4xl md:text-5xl font-bold mb-4">
-          With <span class="text-brand">Markdown</span>
+          Office <span class="text-brand">with Markdown</span>
         </h1>
         <p class="text-lg text-light-c max-w-3xl mx-auto">
           {{ $t("landing.desc") }}

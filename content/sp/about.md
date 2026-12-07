@@ -1,28 +1,28 @@
 ---
 title: Acerca de
-description: Conoce más sobre With Markdown — un editor de documentos Markdown local-first y de código abierto.
+description: Conoce más sobre Office with Markdown — un editor de documentos Markdown local-first y de código abierto.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Bienvenido a **With Markdown** — una forma más sencilla de escribir documentos de cualquier tipo.
+Bienvenido a **Office with Markdown** — una forma más sencilla de escribir documentos de cualquier tipo.
 Creemos que escribir debe ser simple, potente y privado. Por eso creamos
 este editor sobre Markdown, para que puedas concentrarte en las palabras en lugar de pelear con una barra de herramientas.
 
-## ¿Por qué With Markdown?
+## ¿Por qué Office with Markdown?
 
-La mayoría de los procesadores de texto esconden tu contenido en un formato de archivo propietario. With Markdown
+La mayoría de los procesadores de texto esconden tu contenido en un formato de archivo propietario. Office with Markdown
 mantiene tu trabajo en texto plano que puedes leer, editar y llevar a cualquier parte.
 
-With Markdown está diseñado como una **aplicación local-first**, lo que significa que tus documentos, imágenes
+Office with Markdown está diseñado como una **aplicación local-first**, lo que significa que tus documentos, imágenes
 y todos tus datos personales se quedan donde deben estar: en tu dispositivo. Sin almacenamiento en la nube,
 sin minería de datos y tu contenido nunca se transmite. Solo tú y tu escritura.
 
 Ya sea que escribas un libro, un artículo académico, un currículum o notas de reunión,
-With Markdown te da una página real para escribir y archivos limpios para exportar al terminar.
+Office with Markdown te da una página real para escribir y archivos limpios para exportar al terminar.
 
 ## Funciones potentes
 
-No te dejes engañar por su sencillez: With Markdown incluye las funciones que esperas
+No te dejes engañar por su sencillez: Office with Markdown incluye las funciones que esperas
 de un procesador de textos completo:
 
 - **Cualquier documento** — Escribe libros, artículos, currículums, informes y notas en el mismo editor
@@ -44,7 +44,7 @@ Nos tomamos muy en serio tu privacidad. Así protegemos tus datos:
 - **Sin cuenta** — Empieza a escribir de inmediato, sin registro ni inicio de sesión
 - **Sin recopilación de datos (documentos)** — El contenido de tus documentos y tus imágenes nunca se recopilan ni se transmiten
 - **Código abierto** — Código totalmente transparente que puedes auditar y mejorar
-- **Tus datos son tuyos** — Exporta y respalda tus documentos cuando quieras; el control es siempre tuyo
+- **Tus datos son tuyos** — Exporta tus documentos cuando quieras; el control es siempre tuyo
 
 ## Créditos y agradecimientos
 

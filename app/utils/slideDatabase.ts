@@ -1,7 +1,6 @@
 import * as localForage from 'localforage'
-import { copy, downloadFile, isClient, storageToList, uploadFile } from '~/libs/utils'
+import { copy, isClient, storageToList } from '~/libs/utils'
 import { DEFAULT_SLIDE_MARKDOWN, DEFAULT_SLIDE_NAME } from '~/utils/constants/slides'
-import { isValidSlide } from '~/utils/slideValidation'
 import type { SlideListItem, SlideStorage, SlideStorageItem } from '~/types'
 
 const WITH_MARKDOWN_SLIDES_KEY = 'WITH_MARKDOWN_slides'
@@ -113,54 +112,4 @@ export const renameSlide = async (id: string, name: string) => {
     const toast = useAppToast()
     toast.save()
   }
-}
-
-/**
- * Download every slide deck as a JSON file.
- */
-export const saveSlidesToLocal = async () => {
-  const storage = (await getSlideStorage()) || {}
-  downloadFile('with-markdown-slides.json', JSON.stringify(storage))
-}
-
-/**
- * Import slide decks from a JSON file. Existing decks are kept and merged.
- */
-export const importSlidesFromLocal = async (callback?: () => void) => {
-  const toast = useAppToast()
-  const storage = (await getSlideStorage()) || {}
-
-  const merge = async (content: string) => {
-    let data: unknown
-    try {
-      data = JSON.parse(content)
-    }
-    catch {
-      toast.import(false)
-      return
-    }
-
-    if (typeof data !== 'object' || data === null || Array.isArray(data)) {
-      toast.import(false)
-      return
-    }
-
-    const decks = Object.values(data)
-    if (decks.length === 0 || !decks.every(isValidSlide)) {
-      toast.import(false)
-      return
-    }
-
-    const newStorage = {
-      ...storage,
-      ...(data as SlideStorage),
-    }
-
-    await localForage.setItem(WITH_MARKDOWN_SLIDES_KEY, newStorage)
-    toast.import(true)
-
-    if (callback) callback()
-  }
-
-  uploadFile(merge, '.json')
 }

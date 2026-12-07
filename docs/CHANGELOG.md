@@ -4,6 +4,12 @@ This changelog summarizes the project from its initial commit through the latest
 
 ## 2026
 
+### December 7 — Office with Markdown
+
+- Rebranded the application to **Office with Markdown** in all text (artwork unchanged for now) and pointed repository links at `github.com/junian/markdown-office`.
+- Simplified the navigation and page titles to Documents, Presentations, and Images.
+- Removed the SVG Icons and Full Name settings, plus the Backup DB and Restore DB buttons.
+
 ### December 7 — Presentations route
 
 - Moved slide decks from `/slides` to `/presentations`, including `/presentations/<id>` and localized routes, and updated the sidebar, home page, deck cards, and new-deck navigation.

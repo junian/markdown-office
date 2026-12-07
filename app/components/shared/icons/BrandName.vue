@@ -1,3 +1,3 @@
 <template>
-  <span>With <span class="text-brand">Markdown</span></span>
+  <span>Office <span class="text-brand">with Markdown</span></span>
 </template>

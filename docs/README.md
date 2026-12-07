@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/junian/create-with-markdown/master/public/pwa-512x512.png" style="height: 96px;" alt="With Markdown" title="With Markdown" />
+<img src="https://raw.githubusercontent.com/junian/markdown-office/master/public/pwa-512x512.png" style="height: 96px;" alt="Office with Markdown" title="Office with Markdown" />
 
-# With Markdown
+# Office with Markdown
 
 Write anything in Markdown — books, papers, resumes, reports, notes.
 
 [![Start Writing Now](https://img.shields.io/badge/Start_Writing_Now-2563eb?style=for-the-badge&logo=markdown&logoColor=white "Start Writing with Markdown")][app]
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black&style=for-the-badge "Buy me a Coffee")][coffee]
 
-[![With Markdown Banner](https://raw.githubusercontent.com/junian/create-with-markdown/master/public/og-image.png "With Markdown — Write anything in Markdown")][app]
+[![Office with Markdown Banner](https://raw.githubusercontent.com/junian/markdown-office/master/public/og-image.png "Office with Markdown — Write anything in Markdown")][app]
 
 </div>
 
 ## About
 
-With Markdown is a local-first document editor that works like a word processor but is written in Markdown. It combines a code editor with a paginated, print-accurate live preview, practical page and typography controls, and self-contained export options.
+Office with Markdown is a local-first document editor that works like a word processor but is written in Markdown. It combines a code editor with a paginated, print-accurate live preview, practical page and typography controls, and self-contained export options.
 
 Use it for a novel, an academic paper, a resume, a report, or your notes — the same editor and the same clean output, without locking your words inside a proprietary file format.
 
@@ -43,7 +43,7 @@ Highly recommend using Chromium-based browsers, e.g., [Chrome][chrome] or [Micro
 - Add line breaks (`\\[10px]`) or start a new page (`\newpage`) like in LaTeX
 - Automatic page breaking
 - Custom CSS support
-- Manage, rename, duplicate, import, back up, and delete multiple documents
+- Manage, rename, duplicate, import, and delete multiple documents
 - Automatically save editor changes when adding a new line, with Ctrl/Cmd+S support
 - Responsive editing layout for desktop, tablet, and mobile
 - Optional Monaco editor minimap
@@ -54,9 +54,9 @@ Highly recommend using Chromium-based browsers, e.g., [Chrome][chrome] or [Micro
 - Data is saved locally in your browser using IndexedDB browser feature (see [`localForage` repo](https://localforage.github.io/localForage/) for details)
 - **Image Gallery** — upload images and reference them in your document using Markdown or HTML (see below)
 
-## Slides
+## Presentations
 
-With Markdown can also turn Markdown into presentation slides using [Marp](https://marp.app/). Open **My Slides**, write your deck with `---` between slides, pick one of the bundled themes (Default, Gaia, or Uncover), then present it full screen or export it as a PDF or a standalone HTML deck.
+Office with Markdown can also turn Markdown into presentation slides using [Marp](https://marp.app/). Open **Presentations**, write your deck with `---` between slides, pick one of the bundled themes (Default, Gaia, or Uncover), then present it full screen or export it as a PDF or a standalone HTML deck.
 
 ## Icon Support
 
@@ -95,8 +95,8 @@ When exporting to **HTML** or **DOCX**, image references are automatically repla
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/junian/create-with-markdown.git
-    cd create-with-markdown
+    git clone https://github.com/junian/markdown-office.git
+    cd markdown-office
     ```
 
 2. (Optional) Set up your environment variables. Copy the example file and fill in the values you need:

@@ -98,21 +98,6 @@ export const useAppToast = () => {
     })
   }
 
-  const importResume = (msg: boolean) => {
-    if (msg) {
-      toast.add({
-        description: t('notification.import.yes'),
-        color: 'success',
-      })
-    }
-    else {
-      toast.add({
-        description: t('notification.import.no'),
-        color: 'error',
-      })
-    }
-  }
-
   const importLoaded = (filename: string) => {
     toast.add({
       description: t('notification.import.loaded', { filename }),
@@ -153,7 +138,6 @@ export const useAppToast = () => {
     duplicateSlides,
     correct,
     migrateIconify,
-    import: importResume,
     importLoaded,
     uploadImage,
     deleteImage,

@@ -2,10 +2,10 @@ const siteUrl = process.env.NUXT_PUBLIC_SITE_URL || 'https://withmarkdown.com'
 const baseURL = process.env.NUXT_APP_BASE_URL || '/'
 
 export const siteConfig = {
-  name: 'With Markdown',
-  shortName: 'WithMarkdown',
-  cacheId: 'with-markdown',
-  title: 'With Markdown — Write Documents in Markdown',
+  name: 'Office with Markdown',
+  shortName: 'OfficeMD',
+  cacheId: 'office-with-markdown',
+  title: 'Office with Markdown — Write Documents in Markdown',
   description:
     'A local-first editor for writing any document in Markdown — books, papers, resumes — with live page preview and clean PDF, HTML, and DOCX exports.',
   image: `${siteUrl}${baseURL}og-image.png`,

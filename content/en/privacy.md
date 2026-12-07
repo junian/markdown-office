@@ -1,10 +1,10 @@
 ---
 title: Privacy Policy
-description: Learn how With Markdown protects your data — local-first storage, analytics, and data sharing practices.
+description: Learn how Office with Markdown protects your data — local-first storage, analytics, and data sharing practices.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-With Markdown is designed as a **local-first application**.
+Office with Markdown is designed as a **local-first application**.
 You can create and manage your documents without creating an account or
 sending your personal content to an application server.
 
@@ -17,7 +17,7 @@ our servers.
 
 Because the data is local to your browser, clearing site data, using a
 different browser or device, or removing the browser profile may make it
-unavailable. Use the available export and backup features to keep copies
+unavailable. Use the available export features to keep copies
 of information you do not want to lose.
 
 ## Analytics

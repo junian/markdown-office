@@ -34,14 +34,10 @@ settings:
   usage: Penggunaan
   quota: Kuota
   resumes: Dokumen
-  slides: Slide
+  slides: Presentasi
   images: Gambar
   storage_estimate_note: Kuota penyimpanan adalah perkiraan dan dapat berbeda tergantung perangkat dan browser.
   storage_unavailable: Perkiraan penyimpanan tidak tersedia di browser ini.
-  svg_icons: Ikon SVG
-  svg_icons_description: SVG inline di-cache secara lokal agar ekspor tetap berfungsi saat offline.
-  cached_icons: Ikon di-cache
-  clear_svg_cache: Bersihkan Cache SVG
   danger_zone: Zona Berbahaya
   danger_description: Hapus permanen semua dokumen, dek slide, gambar, dan pengaturan aplikasi yang tersimpan di perangkat ini.
   erase_all_data: Hapus Semua Konten dan Pengaturan
@@ -50,8 +46,6 @@ settings:
   confirm: Konfirmasi
   defaults:
     title: Default
-    name: Nama Lengkap
-    name_placeholder: cth., Bruce Wayne
     paper_size: Ukuran Kertas
 
 disqus:
@@ -61,7 +55,7 @@ dialog:
   close: Tutup dialog
 
 head:
-  title: With Markdown — Tulis Dokumen dalam Markdown
+  title: Office with Markdown — Tulis Dokumen dalam Markdown
   desc: Editor local-first untuk menulis dokumen apa pun dalam Markdown — buku, makalah, resume, catatan — dengan pratinjau halaman langsung serta ekspor PDF, HTML, dan DOCX yang rapi.
   keywords: editor dokumen markdown, tulis dokumen dalam markdown, pengolah kata markdown, markdown ke pdf, markdown ke docx, editor markdown
 
@@ -71,7 +65,7 @@ landing:
   start: Mulai Menulis
   feats:
     - title: Sederhana dan Powerful
-      items: Kelola beberapa dokumen<br>Pratinjau real-time<br>Ekspor ke format PDF<br>Ekspor ke HTML<br>Ekspor ke MS Word (beta)<br>Galeri gambar<br>Sepenuhnya dapat disesuaikan<br>Pilih font dan tambahkan ikon<br>Dan <a href="https://github.com/junian/create-with-markdown#features" target="_blank">fitur lainnya</a>
+      items: Kelola beberapa dokumen<br>Pratinjau real-time<br>Ekspor ke format PDF<br>Ekspor ke HTML<br>Ekspor ke MS Word (beta)<br>Galeri gambar<br>Sepenuhnya dapat disesuaikan<br>Pilih font dan tambahkan ikon<br>Dan <a href="https://github.com/junian/markdown-office#features" target="_blank">fitur lainnya</a>
     - title: Keamanan Utama
       items: Open source dan gratis<br>Data disimpan secara lokal<br>Tidak perlu login atau registrasi<br>Data Anda tidak pernah meninggalkan perangkat Anda<br>Tidak ada penyimpanan atau pemrosesan di server<br>Data Anda selalu milik Anda
   analytics_disclaimer: >
@@ -81,20 +75,18 @@ landing:
     Dengan menggunakan aplikasi ini, Anda menyetujui <a href="https://withmarkdown.com/privacy/" target="_blank" class="underline">Kebijakan Privasi</a>.
 
 resumes:
-  my_resumes: Dokumen Saya
-  description: Buat, atur, impor, dan cadangkan dokumen Anda.
+  my_resumes: Dokumen
+  description: Buat, atur, dan kelola dokumen Anda.
   created: "Dibuat: "
   updated: "Diperbarui: "
   new: Baru
   save: Simpan
-  saveas: Cadangkan DB ...
-  import: Pulihkan DB ...
   rename: Ubah Nama
   duplicate: Duplikat
   delete: Hapus
 
 slides:
-  my_slides: Slide Saya
+  my_slides: Presentasi
   description: Buat dan tampilkan dek slide dengan Markdown dan Marp.
   new: Baru
   slide_count: "{count} slide"
@@ -107,8 +99,6 @@ slides:
   export_pdf: Ekspor PDF
   export_html: Ekspor HTML
   export_md: Ekspor Markdown
-  saveas: Cadangkan DB ...
-  restore: Pulihkan DB ...
 
 import:
   title: Impor file
@@ -158,7 +148,7 @@ zoom:
   fit_height: Sesuaikan tinggi
 
 images:
-  my_images: Gambar Saya
+  my_images: Gambar
   description: Kelola gambar lokal untuk digunakan dalam dokumen Anda.
   upload: Unggah Gambar
   sort_asc: Terlama Dulu
@@ -189,6 +179,4 @@ notification:
     yes: Berhasil memigrasikan dan menyimpan {count} ikon Iconify
     no: Tidak ada ikon Iconify lama yang ditemukan
   import:
-    yes: Data berhasil diimpor!
-    no: Format data tidak valid.
     loaded: '{filename} berhasil dimuat'

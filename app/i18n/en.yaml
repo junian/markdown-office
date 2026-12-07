@@ -34,14 +34,10 @@ settings:
   usage: Usage
   quota: Quota
   resumes: Documents
-  slides: Slides
+  slides: Presentations
   images: Images
   storage_estimate_note: Storage quota is an estimate and may vary by device and browser.
   storage_unavailable: Storage estimates are not available in this browser.
-  svg_icons: SVG Icons
-  svg_icons_description: Inline SVGs are cached locally so exports work offline.
-  cached_icons: Cached Icons
-  clear_svg_cache: Clear SVG Cache
   danger_zone: Danger Zone
   danger_description: Permanently erase every document, slide deck, image, and app setting stored on this device.
   erase_all_data: Erase All Content and Settings
@@ -50,8 +46,6 @@ settings:
   confirm: Confirm
   defaults:
     title: Defaults
-    name: Full Name
-    name_placeholder: e.g., Bruce Wayne
     paper_size: Paper Size
 
 disqus:
@@ -61,7 +55,7 @@ dialog:
   close: Close dialog
 
 head:
-  title: With Markdown — Write Documents in Markdown
+  title: Office with Markdown — Write Documents in Markdown
   desc: A local-first editor for writing any document in Markdown — books, papers, resumes, notes — with live page preview and clean PDF, HTML, and DOCX exports.
   keywords: markdown document editor, write documents in markdown, markdown word processor, markdown to pdf, markdown to docx, markdown editor
 
@@ -71,7 +65,7 @@ landing:
   start: Start Writing
   feats:
     - title: Simple and Powerful
-      items: Manage multiple documents<br>Real-time preview<br>Export to PDF format<br>Export to HTML<br>Export to MS Word (beta)<br>Image gallery<br>Fully customizable<br>Pick fonts and add icons<br>And <a href="https://github.com/junian/create-with-markdown#features" target="_blank">more features</a>
+      items: Manage multiple documents<br>Real-time preview<br>Export to PDF format<br>Export to HTML<br>Export to MS Word (beta)<br>Image gallery<br>Fully customizable<br>Pick fonts and add icons<br>And <a href="https://github.com/junian/markdown-office#features" target="_blank">more features</a>
     - title: Security First
       items: Open source and free<br>Data are saved locally<br>No login or registration required<br>Your data never leave your device<br>No server-side storage or processing<br>You own your data, always
   analytics_disclaimer: >
@@ -81,20 +75,18 @@ landing:
     By using this app, you agree to the <a href="https://withmarkdown.com/privacy/" target="_blank" class="underline">Privacy Policy</a>.
 
 resumes:
-  my_resumes: My Documents
-  description: Create, organize, import, and back up your documents.
+  my_resumes: Documents
+  description: Create, organize, and manage your documents.
   created: "Created: "
   updated: "Updated: "
   new: New
   save: Save
-  saveas: Backup DB ...
-  import: Restore DB ...
   rename: Rename
   duplicate: Duplicate
   delete: Delete
 
 slides:
-  my_slides: My Slides
+  my_slides: Presentations
   description: Build and present slide decks with Markdown and Marp.
   new: New
   slide_count: "{count} slides"
@@ -107,8 +99,6 @@ slides:
   export_pdf: Export PDF
   export_html: Export HTML
   export_md: Export Markdown
-  saveas: Backup DB ...
-  restore: Restore DB ...
 
 import:
   title: Import a file
@@ -158,7 +148,7 @@ zoom:
   fit_height: Fit to height
 
 images:
-  my_images: My Images
+  my_images: Images
   description: Manage images stored locally for use in your documents.
   upload: Upload Image
   sort_asc: Oldest First
@@ -189,6 +179,4 @@ notification:
     yes: Migrated and saved {count} Iconify icon(s)
     no: No legacy Iconify icons were found
   import:
-    yes: Data has been successfully imported!
-    no: Data format is invalid.
     loaded: '{filename} is loaded successfully'

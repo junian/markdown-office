@@ -1,29 +1,29 @@
 ---
 title: About
-description: Learn more about With Markdown — a local-first, open-source Markdown document editor.
+description: Learn more about Office with Markdown — a local-first, open-source Markdown document editor.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Welcome to **With Markdown** — a simpler way to write documents of any kind.
+Welcome to **Office with Markdown** — a simpler way to write documents of any kind.
 We believe writing should be simple, powerful, and private. That's why we built
 this editor on top of Markdown, so you can focus on the words instead of fighting
 a toolbar.
 
-## Why With Markdown?
+## Why Office with Markdown?
 
-Most word processors hide your content inside a proprietary file format. With Markdown
+Most word processors hide your content inside a proprietary file format. Office with Markdown
 keeps your work in plain text that you can read, edit, and take anywhere.
 
-With Markdown is designed as a **local-first application**, meaning your documents, images,
+Office with Markdown is designed as a **local-first application**, meaning your documents, images,
 and all personal data stay right where they belong — on your device. No cloud storage,
 no data mining, and your content is never transmitted. Just you and your writing.
 
 Whether you're writing a book, an academic paper, a resume, or meeting notes,
-With Markdown gives you a real page to write on and clean files to export when you're done.
+Office with Markdown gives you a real page to write on and clean files to export when you're done.
 
 ## Powerful Features
 
-Don't let the simplicity fool you — With Markdown packs the features you expect from
+Don't let the simplicity fool you — Office with Markdown packs the features you expect from
 a full word processor:
 
 - **Any Document** — Write books, papers, resumes, reports, and notes in the same editor
@@ -45,7 +45,7 @@ We take your privacy seriously. Here's how we protect your data:
 - **No Account Required** — Start writing immediately without sign-up or login
 - **No Data Collection (Documents)** — Your document content and images are never collected or transmitted
 - **Open Source** — Fully transparent code that you can audit and contribute to
-- **You Own Your Data** — Export and back up your documents anytime, full control always yours
+- **You Own Your Data** — Export your documents anytime, full control always yours
 
 ## Credits & Acknowledgments
 

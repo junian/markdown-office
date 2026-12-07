@@ -22,7 +22,6 @@
             </p>
           </div>
         </div>
-        <FileOptions @update="loadResumes" />
       </div>
 
       <div class="grid justify-between gap-x-1 gap-y-8 grid-cols-[repeat(auto-fill,14rem)]">
