@@ -161,6 +161,11 @@ const navItems = computed<NavigationMenuItem[][]>(() => [
       to: '/presentations',
     },
     {
+      label: t('spreadsheets.title'),
+      icon: 'i-material-symbols:table',
+      to: '/spreadsheets',
+    },
+    {
       label: t('images.my_images'),
       icon: 'i-ic:outline-photo-library',
       to: '/images',

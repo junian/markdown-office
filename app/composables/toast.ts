@@ -61,6 +61,37 @@ export const useAppToast = () => {
     })
   }
 
+  const switchSpreadsheet = (msg: string) => {
+    toast.add({
+      description: t('notification.spreadsheet_switch', { msg }),
+      color: 'info',
+    })
+  }
+
+  const deleteSpreadsheetToast = (msg: string) => {
+    toast.add({
+      description: t('notification.spreadsheet_delete', { msg }),
+      color: 'error',
+    })
+  }
+
+  const newSpreadsheet = () => {
+    toast.add({
+      description: t('notification.spreadsheet_new'),
+      color: 'success',
+    })
+  }
+
+  const duplicateSpreadsheet = (msg: string, newName: string) => {
+    toast.add({
+      description: t('notification.spreadsheet_duplicate', {
+        old: msg,
+        new: newName,
+      }),
+      color: 'success',
+    })
+  }
+
   const duplicate = (msg: string, newName: string) => {
     toast.add({
       description: t('notification.duplicate', {
@@ -136,6 +167,10 @@ export const useAppToast = () => {
     deleteSlides,
     newSlides,
     duplicateSlides,
+    switchSpreadsheet,
+    deleteSpreadsheet: deleteSpreadsheetToast,
+    newSpreadsheet,
+    duplicateSpreadsheet,
     correct,
     migrateIconify,
     importLoaded,

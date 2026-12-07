@@ -86,6 +86,20 @@ export interface SlideListItem extends SlideStorageItem {
   id: string
 }
 
+export type SpreadsheetStorageItem = {
+  name: string
+  markdown: string
+  update: string
+}
+
+export type SpreadsheetStorage = {
+  [id: string]: SpreadsheetStorageItem
+}
+
+export interface SpreadsheetListItem extends SpreadsheetStorageItem {
+  id: string
+}
+
 export type ComboboxItem = {
   label: string
   value: string

@@ -402,7 +402,8 @@ iconify-icon {
    the translate-up hover and drop-shadow on cards are not clipped */
 .resumes-row-wrap,
 .images-row-wrap,
-.slides-row-wrap {
+.slides-row-wrap,
+.spreadsheets-row-wrap {
   @apply overflow-x-auto overflow-y-visible pt-3 -mt-3 pb-3 pr-3 [scrollbar-width:thin];
 }
 
@@ -415,6 +416,10 @@ iconify-icon {
 }
 
 .slides-row {
+  @apply flex flex-nowrap gap-4 pr-3;
+}
+
+.spreadsheets-row {
   @apply flex flex-nowrap gap-4 pr-3;
 }
 
@@ -462,6 +467,45 @@ iconify-icon {
 
 .slide-card-theme {
   @apply ml-auto rounded-full bg-white/20 px-2 py-0.5 text-[0.625rem] font-semibold uppercase tracking-wide;
+}
+
+/* Spreadsheets */
+
+.spreadsheet-card {
+  @apply relative flex aspect-video w-72 flex-col overflow-hidden rounded-xl border border-c bg-white p-4 text-left shadow-c transition-all duration-150 hover:-translate-y-1 hover:shadow-xl dark:bg-[#252526];
+  background-image:
+    linear-gradient(to right, rgb(37 99 235 / 10%) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(37 99 235 / 10%) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.spreadsheet-card--new {
+  @apply items-center justify-center border-2 border-dashed bg-darker-c shadow-none;
+  background-image: none;
+}
+
+.spreadsheet-card--new:hover {
+  @apply bg-white dark:bg-[#252526];
+}
+
+.spreadsheet-card-badge {
+  @apply text-[0.625rem] font-bold uppercase tracking-[0.2em] text-light-c;
+}
+
+.spreadsheet-card-icon {
+  @apply absolute right-4 top-4 text-2xl text-brand opacity-70;
+}
+
+.spreadsheet-card-title {
+  @apply mt-auto line-clamp-2 pr-8 text-lg font-bold leading-tight text-dark-c;
+}
+
+.spreadsheet-card-meta {
+  @apply hstack gap-1.5 pt-1 text-xs font-medium text-light-c;
+}
+
+.spreadsheet-card-dot {
+  @apply opacity-50;
 }
 
 /* edit/[id].vue */
@@ -703,7 +747,7 @@ iconify-icon {
 }
 
 @utility storage-stats {
-  @apply grid flex-1 w-full grid-cols-2 gap-4 lg:grid-cols-4;
+  @apply grid flex-1 w-full grid-cols-2 gap-4 md:grid-cols-3;
 }
 
 @utility storage-unavailable {

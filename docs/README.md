@@ -31,6 +31,7 @@ Highly recommend using Chromium-based browsers, e.g., [Chrome][chrome] or [Micro
 
 - Write any document in Markdown and preview real pages as you type
 - Presentation slides with [Marp](https://marp.app): write a deck in Markdown, present it full screen, and export to PDF or a standalone HTML deck
+- **Spreadsheets**: an Excel-style grid that is saved as a Markdown table, with formulas, undo/redo, and a live Markdown view
 - Works offline ([PWA][pwa])
 - Export to PDF, Markdown, self-contained HTML, and DOCX
 - Export to A4 and US Letter paper sizes
@@ -57,6 +58,12 @@ Highly recommend using Chromium-based browsers, e.g., [Chrome][chrome] or [Micro
 ## Presentations
 
 Office with Markdown can also turn Markdown into presentation slides using [Marp](https://marp.app/). Open **Presentations**, write your deck with `---` between slides, pick one of the bundled themes (Default, Gaia, or Uncover), then present it full screen or export it as a PDF or a standalone HTML deck.
+
+## Spreadsheets
+
+Spreadsheets use an Excel-style grid but are stored as GitHub-flavored Markdown tables. Cells can contain text, numbers, or formulas such as `=SUM(B2:B10)`, and the **Markdown** button shows the exact table that is saved. Use **Export Markdown** to download a sheet.
+
+Supported formulas include `SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `COUNTA`, `ABS`, `ROUND`, and `IF`, plus cell/range references, arithmetic, and comparisons.
 
 ## Icon Support
 

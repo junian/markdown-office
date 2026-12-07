@@ -35,11 +35,12 @@ settings:
   quota: Cuota
   resumes: Documentos
   slides: Presentaciones
+  spreadsheets: Hojas de cálculo
   images: Imágenes
   storage_estimate_note: La cuota de almacenamiento es una estimación y puede variar según el dispositivo y el navegador.
   storage_unavailable: Las estimaciones de almacenamiento no están disponibles en este navegador.
   danger_zone: Zona de riesgo
-  danger_description: Borra permanentemente todos los documentos, presentaciones, imágenes y ajustes de la app guardados en este dispositivo.
+  danger_description: Borra permanentemente todos los documentos, presentaciones, hojas de cálculo, imágenes y ajustes de la app guardados en este dispositivo.
   erase_all_data: Borrar Todo el Contenido y los Ajustes
   erase_warning: Esta acción eliminará todos los datos y restaurará la app a su estado de fábrica. Esta acción no se puede deshacer.
   type_delete: Escribe DELETE para confirmar.
@@ -98,6 +99,25 @@ slides:
   exit_present: Salir de la presentación
   export_pdf: Exportar PDF
   export_html: Exportar HTML
+  export_md: Exportar Markdown
+
+spreadsheets:
+  title: Hojas de cálculo
+  description: Crea y edita hojas de cálculo guardadas como tablas Markdown.
+  new: Nuevo
+  loading: Cargando hoja de cálculo...
+  add_row: Añadir fila
+  add_column: Añadir columna
+  delete_row: Eliminar fila
+  delete_column: Eliminar columna
+  undo: Deshacer
+  redo: Rehacer
+  markdown: Markdown
+  markdown_description: Esta hoja de cálculo se guarda como una tabla Markdown.
+  markdown_table: Tabla Markdown
+  formula: Fórmula
+  formula_count: "Fórmulas: {count}"
+  copy_markdown: Copiar Markdown
   export_md: Exportar Markdown
 
 import:
@@ -172,6 +192,10 @@ notification:
   slide_delete: Las diapositivas "{msg}" han sido eliminadas
   slide_new: Nueva presentación creada
   slide_duplicate: Se ha creado la copia "{new}" de las diapositivas "{old}"
+  spreadsheet_switch: Cambiado a la hoja de cálculo "{msg}"
+  spreadsheet_delete: La hoja de cálculo "{msg}" ha sido eliminada
+  spreadsheet_new: Nueva hoja de cálculo creada
+  spreadsheet_duplicate: Se ha creado la copia "{new}" de la hoja de cálculo "{old}"
   correct:
     yes: Se han corregido {num} palabras
     no: ¡Todo el texto ya estaba correcto!

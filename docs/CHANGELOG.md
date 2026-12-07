@@ -4,6 +4,14 @@ This changelog summarizes the project from its initial commit through the latest
 
 ## 2026
 
+### December 7 — Spreadsheets
+
+- Added a **Spreadsheets** section with its own list and editor at `/spreadsheets/<id>`.
+- Added an Excel-style grid: cell selection and editing, a formula bar, arrow/Tab/Enter navigation, TSV copy/paste, undo/redo, and add/delete rows and columns.
+- Spreadsheets are stored as GitHub-flavored Markdown tables, with a live Markdown source panel and Markdown export.
+- Added an in-house formula engine with cell/range references, arithmetic, comparisons, and `SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `COUNTA`, `ABS`, `ROUND`, and `IF`.
+- Added spreadsheet cards to the home page and sidebar, a storage count, erase-all support, and localized UI strings. No new dependencies were added.
+
 ### December 7 — Office with Markdown
 
 - Rebranded the application to **Office with Markdown** in all text (artwork unchanged for now) and pointed repository links at `github.com/junian/markdown-office`.

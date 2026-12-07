@@ -35,11 +35,12 @@ settings:
   quota: Kuota
   resumes: Dokumen
   slides: Presentasi
+  spreadsheets: Spreadsheet
   images: Gambar
   storage_estimate_note: Kuota penyimpanan adalah perkiraan dan dapat berbeda tergantung perangkat dan browser.
   storage_unavailable: Perkiraan penyimpanan tidak tersedia di browser ini.
   danger_zone: Zona Berbahaya
-  danger_description: Hapus permanen semua dokumen, dek slide, gambar, dan pengaturan aplikasi yang tersimpan di perangkat ini.
+  danger_description: Hapus permanen semua dokumen, dek slide, spreadsheet, gambar, dan pengaturan aplikasi yang tersimpan di perangkat ini.
   erase_all_data: Hapus Semua Konten dan Pengaturan
   erase_warning: Tindakan ini akan menghapus semua data dan mengembalikan aplikasi ke keadaan awal. Tindakan ini tidak dapat dibatalkan.
   type_delete: Ketik DELETE untuk mengonfirmasi.
@@ -98,6 +99,25 @@ slides:
   exit_present: Keluar dari presentasi
   export_pdf: Ekspor PDF
   export_html: Ekspor HTML
+  export_md: Ekspor Markdown
+
+spreadsheets:
+  title: Spreadsheet
+  description: Buat dan edit spreadsheet yang disimpan sebagai tabel Markdown.
+  new: Baru
+  loading: Memuat spreadsheet...
+  add_row: Tambah baris
+  add_column: Tambah kolom
+  delete_row: Hapus baris
+  delete_column: Hapus kolom
+  undo: Urungkan
+  redo: Ulangi
+  markdown: Markdown
+  markdown_description: Spreadsheet ini disimpan sebagai tabel Markdown.
+  markdown_table: Tabel Markdown
+  formula: Rumus
+  formula_count: "Rumus: {count}"
+  copy_markdown: Salin Markdown
   export_md: Ekspor Markdown
 
 import:
@@ -172,6 +192,10 @@ notification:
   slide_delete: Slide "{msg}" telah dihapus
   slide_new: Dek slide baru dibuat
   slide_duplicate: Salinan slide "{old}" dibuat "{new}"
+  spreadsheet_switch: Beralih ke spreadsheet "{msg}"
+  spreadsheet_delete: Spreadsheet "{msg}" telah dihapus
+  spreadsheet_new: Spreadsheet baru dibuat
+  spreadsheet_duplicate: Salinan spreadsheet "{old}" dibuat "{new}"
   correct:
     yes: Memperbaiki {num} kata
     no: Semua huruf sudah benar!

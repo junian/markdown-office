@@ -35,11 +35,12 @@ settings:
   quota: 配额
   resumes: 文档
   slides: 演示文稿
+  spreadsheets: 电子表格
   images: 图片
   storage_estimate_note: 存储配额为估算值，可能因设备和浏览器而异。
   storage_unavailable: 此浏览器不支持存储空间估算。
   danger_zone: 危险区域
-  danger_description: 永久删除存储在此设备上的所有文档、幻灯片、图片和应用设置。
+  danger_description: 永久删除存储在此设备上的所有文档、幻灯片、电子表格、图片和应用设置。
   erase_all_data: 清除所有内容和设置
   erase_warning: 此操作将删除所有数据并将本应用恢复至出厂状态，且无法撤销。
   type_delete: 输入 DELETE 以确认。
@@ -98,6 +99,25 @@ slides:
   exit_present: 退出演示
   export_pdf: 导出为 PDF
   export_html: 导出为 HTML
+  export_md: 导出为 Markdown
+
+spreadsheets:
+  title: 电子表格
+  description: 创建并编辑以 Markdown 表格保存的电子表格。
+  new: 新建
+  loading: 正在加载电子表格...
+  add_row: 插入行
+  add_column: 插入列
+  delete_row: 删除行
+  delete_column: 删除列
+  undo: 撤销
+  redo: 重做
+  markdown: Markdown
+  markdown_description: 此电子表格以 Markdown 表格形式保存。
+  markdown_table: Markdown 表格
+  formula: 公式
+  formula_count: "公式：{count}"
+  copy_markdown: 复制 Markdown
   export_md: 导出为 Markdown
 
 import:
@@ -172,6 +192,10 @@ notification:
   slide_delete: 已删除幻灯片 "{msg}"
   slide_new: 新建幻灯片成功
   slide_duplicate: 已创建幻灯片 "{old}" 的副本 "{new}"
+  spreadsheet_switch: 已切换到电子表格 "{msg}"
+  spreadsheet_delete: 已删除电子表格 "{msg}"
+  spreadsheet_new: 新建电子表格成功
+  spreadsheet_duplicate: 已创建电子表格 "{old}" 的副本 "{new}"
   correct:
     yes: 成功修正 {num} 个单词
     no: 所有拼写均已正确！

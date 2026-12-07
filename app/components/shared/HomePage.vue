@@ -110,6 +110,52 @@
         </div>
       </section>
 
+      <!-- Recent Spreadsheets Section -->
+      <section class="mb-14">
+        <div class="flex items-center justify-between mb-6">
+          <div class="hstack gap-3">
+            <span class="circle size-9 shrink-0 bg-brand text-white">
+              <UIcon
+                name="i-material-symbols:table"
+                class="text-lg"
+              />
+            </span>
+            <div>
+              <h2 class="text-2xl font-bold">
+                {{ $t("spreadsheets.title") }}
+              </h2>
+              <p class="mt-0.5 text-sm text-light-c">
+                {{ $t("spreadsheets.description") }}
+              </p>
+            </div>
+          </div>
+          <ULink
+            raw
+            class="hstack gap-1.5 px-4 py-2 rounded-lg border border-c text-sm font-medium hover:bg-darker-c transition-colors"
+            to="/spreadsheets"
+          >
+            <span>{{ $t("nav.see_more") }}</span>
+            <UIcon
+              name="i-tabler:arrow-right"
+              class="text-base"
+            />
+          </ULink>
+        </div>
+
+        <div class="spreadsheets-row-wrap">
+          <div class="spreadsheets-row">
+            <NewSpreadsheet />
+            <SpreadsheetItem
+              v-for="spreadsheet in recentSpreadsheets"
+              :key="spreadsheet.id"
+              class="shrink-0"
+              :spreadsheet="spreadsheet"
+              @update="loadSpreadsheets"
+            />
+          </div>
+        </div>
+      </section>
+
       <!-- Recent Images Section -->
       <section>
         <div class="flex items-center justify-between mb-6">
@@ -163,17 +209,19 @@
 </template>
 
 <script lang="ts" setup>
-import type { ResumeListItem, ImageListItem, SlideListItem } from '~/types'
+import type { ResumeListItem, ImageListItem, SlideListItem, SpreadsheetListItem } from '~/types'
 
 const RECENT_COUNT = 5
 
 const resumeList = ref<ResumeListItem[]>()
 const imageList = ref<ImageListItem[]>()
 const slideList = ref<SlideListItem[]>()
+const spreadsheetList = ref<SpreadsheetListItem[]>()
 
 const recentResumes = computed(() => resumeList.value?.slice(0, RECENT_COUNT))
 const recentImages = computed(() => imageList.value?.slice(0, RECENT_COUNT))
 const recentSlides = computed(() => slideList.value?.slice(0, RECENT_COUNT))
+const recentSpreadsheets = computed(() => spreadsheetList.value?.slice(0, RECENT_COUNT))
 
 const loadResumes = async () => {
   resumeList.value = await getResumeList()
@@ -187,7 +235,11 @@ const loadSlides = async () => {
   slideList.value = await getSlideList()
 }
 
+const loadSpreadsheets = async () => {
+  spreadsheetList.value = await getSpreadsheetList()
+}
+
 onMounted(async () => {
-  await Promise.all([loadResumes(), loadImages(), loadSlides()])
+  await Promise.all([loadResumes(), loadImages(), loadSlides(), loadSpreadsheets()])
 })
 </script>
