@@ -153,7 +153,7 @@ const navItems = computed<NavigationMenuItem[][]>(() => [
     {
       label: t('resumes.my_resumes'),
       icon: 'i-ep:document',
-      to: '/resumes',
+      to: '/documents',
     },
     {
       label: t('slides.my_slides'),

@@ -40,7 +40,7 @@
           <ULink
             raw
             class="hstack gap-1.5 px-4 py-2 rounded-lg border border-c text-sm font-medium hover:bg-darker-c transition-colors"
-            to="/resumes"
+            to="/documents"
           >
             <span>{{ $t("nav.see_more") }}</span>
             <UIcon
