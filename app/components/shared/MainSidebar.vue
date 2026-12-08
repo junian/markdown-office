@@ -24,6 +24,7 @@
       >
         <Logo class="shrink-0 text-base" />
         <BrandName />
+        <BetaBadge class="ml-0.5" />
       </ULink>
     </div>
 
@@ -48,8 +49,9 @@
             v-show="!isCollapsed"
             class="shrink-0 text-base"
           />
-          <div class="brand-title sidebar-label">
+          <div class="brand-title sidebar-label flex flex-col items-start gap-0.5">
             <BrandName />
+            <BetaBadge />
           </div>
         </ULink>
 
@@ -62,6 +64,10 @@
           :aria-label="isCollapsed ? 'Expand navigation' : 'Collapse navigation'"
           :aria-expanded="!isCollapsed"
           @click="toggleSidebar"
+        />
+        <BetaBadge
+          v-if="isCollapsed"
+          class="mx-auto mt-1 max-md:hidden"
         />
       </div>
 

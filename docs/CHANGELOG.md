@@ -4,6 +4,10 @@ This changelog summarizes the project from its initial commit through the latest
 
 ## 2026
 
+### December 7 — Beta label
+
+- Added a configurable Beta badge next to the app name, in the mobile header, and in the collapsed navigation rail used by the document, presentation, and spreadsheet editors. Set `beta: false` in `configs/siteConfig.ts` to hide it everywhere.
+
 ### December 7 — Spreadsheets
 
 - Added a **Spreadsheets** section with its own list and editor at `/spreadsheets/<id>`.

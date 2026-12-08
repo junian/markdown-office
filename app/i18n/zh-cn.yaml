@@ -1,6 +1,9 @@
 lang: 语言
 toggle_dark: 切换深色模式
 
+beta:
+  description: 本应用处于测试阶段，功能可能会变化。
+
 nav:
   home: 首页
   about: 关于

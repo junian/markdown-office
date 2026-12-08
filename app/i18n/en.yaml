@@ -1,6 +1,9 @@
 lang: Language
 toggle_dark: Toggle dark mode
 
+beta:
+  description: This app is in beta. Features may change.
+
 nav:
   home: Home
   about: About

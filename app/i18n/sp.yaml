@@ -1,6 +1,9 @@
 lang: Idioma
 toggle_dark: Cambiar tema claro/oscuro
 
+beta:
+  description: Esta aplicación está en beta. Las funciones pueden cambiar.
+
 nav:
   home: Inicio
   about: Acerca de

@@ -1,6 +1,9 @@
 lang: Bahasa
 toggle_dark: Ubah mode gelap
 
+beta:
+  description: Aplikasi ini masih dalam versi beta. Fitur dapat berubah.
+
 nav:
   home: Beranda
   about: Tentang
