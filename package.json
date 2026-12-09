@@ -2,8 +2,6 @@
   "name": "office-with-markdown",
   "version": "0.1.0",
   "private": true,
-  "repository": "git@github.com:junian/markdown-office.git",
-  "author": "Junian Triajianto <author@junian.dev>",
   "packageManager": "pnpm@12.26.0",
   "type": "module",
   "engines": {
