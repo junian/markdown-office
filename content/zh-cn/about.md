@@ -1,28 +1,28 @@
 ---
 title: 关于
-description: 了解 Office with Markdown —— 一款本地优先的开源 Markdown 文档编辑器。
+description: 了解 Markdown Office —— 一款本地优先的开源 Markdown 文档编辑器。
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-欢迎使用 **Office with Markdown** —— 一种更简单的文档写作方式。
+欢迎使用 **Markdown Office** —— 一种更简单的文档写作方式。
 我们相信写作应当是简单、强大且私密的。因此我们在 Markdown 之上构建了
 这款编辑器，让你专注于文字，而不是与工具栏较劲。
 
-## 为什么选择 Office with Markdown？
+## 为什么选择 Markdown Office？
 
-大多数文字处理软件把你的内容藏在专有文件格式里。Office with Markdown
+大多数文字处理软件把你的内容藏在专有文件格式里。Markdown Office
 让作品保持为纯文本，你可以随时阅读、编辑和带走。
 
-Office with Markdown 采用**本地优先**设计：你的文档、图片和所有个人数据
+Markdown Office 采用**本地优先**设计：你的文档、图片和所有个人数据
 都留在它们该在的地方——你的设备上。没有云端存储，
 没有数据挖掘，内容从不被传输。只有你和你的文字。
 
 无论你在写书、学术论文、简历还是会议记录，
-Office with Markdown 都为你提供真实的页面来写作，完成后导出干净的文件。
+Markdown Office 都为你提供真实的页面来写作，完成后导出干净的文件。
 
 ## 强大功能
 
-别被它的简洁外表骗了——Office with Markdown 具备完整文字处理软件应有的功能：
+别被它的简洁外表骗了——Markdown Office 具备完整文字处理软件应有的功能：
 
 - **任何文档**——在同一个编辑器中写书、论文、简历、报告和笔记
 - **演示幻灯片**——用 Markdown 制作 Marp 幻灯片并全屏演示
@@ -73,7 +73,7 @@ Office with Markdown 都为你提供真实的页面来写作，完成后导出�
 
 ## 分析
 
-当你使用托管在 [withmarkdown.com](https://withmarkdown.com/){target="_blank" rel="nofollow noopener noreferrer"} 的版本时，
+当你使用托管在 [office.withmarkdown.com](https://office.withmarkdown.com/){target="_blank" rel="nofollow noopener noreferrer"} 的版本时，
 我们使用 **Google Analytics** 和 **Cloudflare Web Analytics** 了解汇总的使用情况。
 这有助于我们通过浏览量、活跃用户等信息改进应用。
 

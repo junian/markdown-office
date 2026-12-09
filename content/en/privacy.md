@@ -1,10 +1,10 @@
 ---
 title: Privacy Policy
-description: Learn how Office with Markdown protects your data — local-first storage, analytics, and data sharing practices.
+description: Learn how Markdown Office protects your data — local-first storage, analytics, and data sharing practices.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Office with Markdown is designed as a **local-first application**.
+Markdown Office is designed as a **local-first application**.
 You can create and manage your documents without creating an account or
 sending your personal content to an application server.
 

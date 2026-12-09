@@ -58,7 +58,7 @@ dialog:
   close: Cerrar diálogo
 
 head:
-  title: Office with Markdown — Escribe Documentos en Markdown
+  title: Markdown Office — Escribe Documentos en Markdown
   desc: Un editor local-first para escribir cualquier documento en Markdown — libros, artículos, currículums, notas — con vista previa de página en vivo y exportaciones limpias a PDF, HTML y DOCX.
   keywords: editor de documentos markdown, escribir documentos en markdown, procesador de textos markdown, markdown a pdf, markdown a docx, editor markdown
 
@@ -72,10 +72,10 @@ landing:
     - title: Seguridad Primero
       items: Open source y gratuito<br>Los datos se guardan en local<br>No se requiere inicio de sesión ni registro<br>Tus datos nunca salen de tu dispositivo<br>Sin almacenamiento ni procesamiento en el servidor<br>Tus datos son siempre tuyos
   analytics_disclaimer: >
-    Cuando se accede desde <a href="https://withmarkdown.com/" target="_blank" class="underline">withmarkdown.com</a>,
+    Cuando se accede desde <a href="https://office.withmarkdown.com/" target="_blank" class="underline">office.withmarkdown.com</a>,
     esta aplicación utiliza <strong>Google Analytics</strong> y <strong>Cloudflare Web Analytics</strong> para medir
     métricas de uso agregadas como visitas a páginas y usuarios activos. El contenido de tus documentos y tus imágenes nunca se recopilan ni se transmiten.
-    Al usar esta aplicación, aceptas la <a href="https://withmarkdown.com/privacy/" target="_blank" class="underline">Política de Privacidad</a>.
+    Al usar esta aplicación, aceptas la <a href="https://office.withmarkdown.com/privacy/" target="_blank" class="underline">Política de Privacidad</a>.
 
 resumes:
   my_resumes: Documentos

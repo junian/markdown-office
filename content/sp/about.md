@@ -1,28 +1,28 @@
 ---
 title: Acerca de
-description: Conoce más sobre Office with Markdown — un editor de documentos Markdown local-first y de código abierto.
+description: Conoce más sobre Markdown Office — un editor de documentos Markdown local-first y de código abierto.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Bienvenido a **Office with Markdown** — una forma más sencilla de escribir documentos de cualquier tipo.
+Bienvenido a **Markdown Office** — una forma más sencilla de escribir documentos de cualquier tipo.
 Creemos que escribir debe ser simple, potente y privado. Por eso creamos
 este editor sobre Markdown, para que puedas concentrarte en las palabras en lugar de pelear con una barra de herramientas.
 
-## ¿Por qué Office with Markdown?
+## ¿Por qué Markdown Office?
 
-La mayoría de los procesadores de texto esconden tu contenido en un formato de archivo propietario. Office with Markdown
+La mayoría de los procesadores de texto esconden tu contenido en un formato de archivo propietario. Markdown Office
 mantiene tu trabajo en texto plano que puedes leer, editar y llevar a cualquier parte.
 
-Office with Markdown está diseñado como una **aplicación local-first**, lo que significa que tus documentos, imágenes
+Markdown Office está diseñado como una **aplicación local-first**, lo que significa que tus documentos, imágenes
 y todos tus datos personales se quedan donde deben estar: en tu dispositivo. Sin almacenamiento en la nube,
 sin minería de datos y tu contenido nunca se transmite. Solo tú y tu escritura.
 
 Ya sea que escribas un libro, un artículo académico, un currículum o notas de reunión,
-Office with Markdown te da una página real para escribir y archivos limpios para exportar al terminar.
+Markdown Office te da una página real para escribir y archivos limpios para exportar al terminar.
 
 ## Funciones potentes
 
-No te dejes engañar por su sencillez: Office with Markdown incluye las funciones que esperas
+No te dejes engañar por su sencillez: Markdown Office incluye las funciones que esperas
 de un procesador de textos completo:
 
 - **Cualquier documento** — Escribe libros, artículos, currículums, informes y notas en el mismo editor
@@ -74,7 +74,7 @@ posibles herramientas como esta. Gracias especiales a estos proyectos y librerí
 
 ## Analítica
 
-Cuando usas la versión alojada en [withmarkdown.com](https://withmarkdown.com/){target="_blank" rel="nofollow noopener noreferrer"},
+Cuando usas la versión alojada en [office.withmarkdown.com](https://office.withmarkdown.com/){target="_blank" rel="nofollow noopener noreferrer"},
 usamos **Google Analytics** y **Cloudflare Web Analytics** para entender patrones de uso agregados.
 Esto nos ayuda a mejorar la aplicación mostrándonos cosas como páginas vistas y usuarios activos.
 

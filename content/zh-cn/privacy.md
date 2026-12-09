@@ -1,10 +1,10 @@
 ---
 title: 隐私政策
-description: 了解 Office with Markdown 如何保护你的数据——本地优先存储、分析以及数据共享做法。
+description: 了解 Markdown Office 如何保护你的数据——本地优先存储、分析以及数据共享做法。
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Office with Markdown 采用**本地优先**设计。
+Markdown Office 采用**本地优先**设计。
 你无需创建账号，也无需将个人内容发送到应用服务器，
 即可创建和管理文档。
 

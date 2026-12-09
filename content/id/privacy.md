@@ -1,10 +1,10 @@
 ---
 title: Kebijakan Privasi
-description: Pelajari bagaimana Office with Markdown melindungi data Anda — penyimpanan lokal-first, analitik, dan praktik berbagi data.
+description: Pelajari bagaimana Markdown Office melindungi data Anda — penyimpanan lokal-first, analitik, dan praktik berbagi data.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Office with Markdown dirancang sebagai **aplikasi local-first**.
+Markdown Office dirancang sebagai **aplikasi local-first**.
 Anda dapat membuat dan mengelola dokumen tanpa membuat akun atau
 mengirim konten pribadi ke server aplikasi.
 

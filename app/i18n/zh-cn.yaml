@@ -58,7 +58,7 @@ dialog:
   close: 关闭对话框
 
 head:
-  title: Office with Markdown — 用 Markdown 写文档
+  title: Markdown Office — 用 Markdown 写文档
   desc: 本地优先的编辑器，用 Markdown 撰写任何文档——书籍、论文、简历、笔记，支持实时页面预览，并可导出为 PDF、HTML 和 DOCX。
   keywords: Markdown 文档编辑器, 用 Markdown 写文档, Markdown 文字处理, Markdown 转 PDF, Markdown 转 DOCX, Markdown 编辑器
 
@@ -72,10 +72,10 @@ landing:
     - title: 隐私优先
       items: 开源且免费<br>数据保存在本地<br>无需登录或注册<br>您的数据永远不会离开您的设备<br>无服务器端存储或处理<br>您的数据始终属于您
   analytics_disclaimer: >
-    通过 <a href="https://withmarkdown.com/" target="_blank" class="underline">withmarkdown.com</a> 访问时，
+    通过 <a href="https://office.withmarkdown.com/" target="_blank" class="underline">office.withmarkdown.com</a> 访问时，
     本应用会使用 <strong>Google Analytics</strong> 和 <strong>Cloudflare Web Analytics</strong> 来衡量浏览量、活跃用户等汇总使用指标。
     您的文档内容和图片绝不会被收集或传输。
-    使用本应用即表示您同意 <a href="https://withmarkdown.com/privacy/" target="_blank" class="underline">隐私政策</a>。
+    使用本应用即表示您同意 <a href="https://office.withmarkdown.com/privacy/" target="_blank" class="underline">隐私政策</a>。
 
 resumes:
   my_resumes: 文档

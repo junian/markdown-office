@@ -4,6 +4,11 @@ This changelog summarizes the project from its initial commit through the latest
 
 ## 2026
 
+### December 9 — Markdown Office
+
+- Rebranded the application to **Markdown Office** in all user-facing text, metadata, and exports.
+- Moved the default site URL to `https://office.withmarkdown.com`.
+
 ### December 7 — Beta label
 
 - Added a configurable Beta badge next to the app name, in the mobile header, and in the collapsed navigation rail used by the document, presentation, and spreadsheet editors. Set `beta: false` in `configs/siteConfig.ts` to hide it everywhere.

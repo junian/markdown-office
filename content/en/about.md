@@ -1,29 +1,29 @@
 ---
 title: About
-description: Learn more about Office with Markdown — a local-first, open-source Markdown document editor.
+description: Learn more about Markdown Office — a local-first, open-source Markdown document editor.
 lastModified: 2026-11-19T00:00:00Z
 ---
 
-Welcome to **Office with Markdown** — a simpler way to write documents of any kind.
+Welcome to **Markdown Office** — a simpler way to write documents of any kind.
 We believe writing should be simple, powerful, and private. That's why we built
 this editor on top of Markdown, so you can focus on the words instead of fighting
 a toolbar.
 
-## Why Office with Markdown?
+## Why Markdown Office?
 
-Most word processors hide your content inside a proprietary file format. Office with Markdown
+Most word processors hide your content inside a proprietary file format. Markdown Office
 keeps your work in plain text that you can read, edit, and take anywhere.
 
-Office with Markdown is designed as a **local-first application**, meaning your documents, images,
+Markdown Office is designed as a **local-first application**, meaning your documents, images,
 and all personal data stay right where they belong — on your device. No cloud storage,
 no data mining, and your content is never transmitted. Just you and your writing.
 
 Whether you're writing a book, an academic paper, a resume, or meeting notes,
-Office with Markdown gives you a real page to write on and clean files to export when you're done.
+Markdown Office gives you a real page to write on and clean files to export when you're done.
 
 ## Powerful Features
 
-Don't let the simplicity fool you — Office with Markdown packs the features you expect from
+Don't let the simplicity fool you — Markdown Office packs the features you expect from
 a full word processor:
 
 - **Any Document** — Write books, papers, resumes, reports, and notes in the same editor
@@ -75,7 +75,7 @@ tools like this possible. Special thanks to these projects and libraries:
 
 ## Analytics
 
-When you use the hosted version at [withmarkdown.com](https://withmarkdown.com/){target="_blank" rel="nofollow noopener noreferrer"},
+When you use the hosted version at [office.withmarkdown.com](https://office.withmarkdown.com/){target="_blank" rel="nofollow noopener noreferrer"},
 we use **Google Analytics** and **Cloudflare Web Analytics** to understand aggregate usage patterns.
 These help us improve the application by showing us things like page views and active users.
 

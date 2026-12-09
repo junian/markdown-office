@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/junian/markdown-office/master/public/pwa-512x512.png" style="height: 96px;" alt="Office with Markdown" title="Office with Markdown" />
+<img src="https://raw.githubusercontent.com/junian/markdown-office/master/public/pwa-512x512.png" style="height: 96px;" alt="Markdown Office" title="Markdown Office" />
 
-# Office with Markdown
+# Markdown Office
 
 Write anything in Markdown — books, papers, resumes, reports, notes.
 
 [![Start Writing Now](https://img.shields.io/badge/Start_Writing_Now-2563eb?style=for-the-badge&logo=markdown&logoColor=white "Start Writing with Markdown")][app]
 
-[![Office with Markdown Banner](https://raw.githubusercontent.com/junian/markdown-office/master/public/og-image.png "Office with Markdown — Write anything in Markdown")][app]
+[![Markdown Office Banner](https://raw.githubusercontent.com/junian/markdown-office/master/public/og-image.png "Markdown Office — Write anything in Markdown")][app]
 
 </div>
 
 ## About
 
-Office with Markdown is a local-first document editor that works like a word processor but is written in Markdown. It combines a code editor with a paginated, print-accurate live preview, practical page and typography controls, and self-contained export options.
+Markdown Office is a local-first document editor that works like a word processor but is written in Markdown. It combines a code editor with a paginated, print-accurate live preview, practical page and typography controls, and self-contained export options.
 
 Use it for a novel, an academic paper, a resume, a report, or your notes — the same editor and the same clean output, without locking your words inside a proprietary file format.
 
@@ -56,7 +56,7 @@ Highly recommend using Chromium-based browsers, e.g., [Chrome][chrome] or [Micro
 
 ## Presentations
 
-Office with Markdown can also turn Markdown into presentation slides using [Marp](https://marp.app/). Open **Presentations**, write your deck with `---` between slides, pick one of the bundled themes (Default, Gaia, or Uncover), then present it full screen or export it as a PDF or a standalone HTML deck.
+Markdown Office can also turn Markdown into presentation slides using [Marp](https://marp.app/). Open **Presentations**, write your deck with `---` between slides, pick one of the bundled themes (Default, Gaia, or Uncover), then present it full screen or export it as a PDF or a standalone HTML deck.
 
 ## Spreadsheets
 
@@ -131,7 +131,7 @@ cp .env.example .env
 
 | Variable | Description |
 |---|---|
-| `NUXT_PUBLIC_SITE_URL` | Site origin URL (e.g. `https://example.com`). Defaults to `https://withmarkdown.com`. |
+| `NUXT_PUBLIC_SITE_URL` | Site origin URL (e.g. `https://example.com`). Defaults to `https://office.withmarkdown.com`. |
 | `NUXT_APP_BASE_URL` | Site base URL (e.g. `/` for root or `/my-app/` for a subpath). Defaults to `/`. |
 | `NUXT_PUBLIC_GOOGLE_FONTS_KEY` | [Google Fonts Developer API Key](https://developers.google.com/fonts/docs/developer_api#APIKey). Required to enable the font picker that lists fonts from Google Fonts. Without this key the font selection will only show locally available fonts. |
 | `NUXT_PUBLIC_SCRIPTS_GOOGLE_ANALYTICS_ID` | [Google Analytics 4](https://analytics.google.com/) Measurement ID (e.g. `G-XXXXXXXXXX`). Enables GA4 page-view and event tracking. Leave empty to disable analytics. |
@@ -161,4 +161,4 @@ See [ACKNOWLEDGMENTS](ACKNOWLEDGMENTS.md) for credits.
 [edge]: <https://www.microsoft.com/en-us/edge/> "Download Microsoft Edge"
 [pwa]: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
 [sw]: https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
-[app]: <https://withmarkdown.com/> "Write anything in Markdown"
+[app]: <https://office.withmarkdown.com/> "Write anything in Markdown"
