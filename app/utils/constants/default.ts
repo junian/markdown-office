@@ -1,6 +1,5 @@
 import type { ResumeStyles } from '~/types'
 import defaultResumeCSS from '~/assets/default-resume.css.txt?raw'
-import defaultResumeMarkdown from '~/assets/default-resume.md?raw'
 import { SYSTEM_CJK_FONT_FAMILY } from './data'
 
 export const DEFAULT_NAME = 'Untitled Document'
@@ -22,7 +21,7 @@ export const DEFAULT_STYLES = {
   paper: 'A4',
 } as ResumeStyles
 
-export const DEFAULT_MD_CONTENT = defaultResumeMarkdown
+export const DEFAULT_MD_CONTENT = ''
 
 export const PREVIEW_SELECTOR = '#vue-smart-pages-preview'
 
