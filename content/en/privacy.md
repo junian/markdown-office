@@ -48,5 +48,5 @@ this page.
 
 ## Contact
 
-For questions about this privacy policy, visit
-[Junian.dev](https://www.junian.dev/){target="_blank" rel="noopener"}.
+For questions about this privacy policy, open an issue in the
+[project repository](https://github.com/junian/markdown-office/issues){target="_blank" rel="noopener"}.

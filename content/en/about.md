@@ -87,5 +87,4 @@ By using the hosted version, you agree to our [Privacy Policy](./privacy/).
 ## Get in Touch
 
 Have questions, feedback, or want to contribute? We'd love to hear from you!
-Visit [Junian.dev](https://www.junian.dev/){target="_blank" rel="nofollow noopener noreferrer"} or check out the
-repository to get involved.
+Check out the repository to get involved.

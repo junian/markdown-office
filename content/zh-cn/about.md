@@ -85,5 +85,4 @@ Google Analytics 以假名方式使用，不会向分析服务商传输任何文
 ## 联系我们
 
 有疑问、反馈或想参与贡献？我们很乐意听到你的声音！
-访问 [Junian.dev](https://www.junian.dev/){target="_blank" rel="nofollow noopener noreferrer"} 或查看
-仓库参与其中。
+查看仓库参与其中。

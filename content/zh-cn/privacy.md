@@ -42,5 +42,5 @@ Office with Markdown 采用**本地优先**设计。
 
 ## 联系方式
 
-如对本隐私政策有疑问，请访问
-[Junian.dev](https://www.junian.dev/){target="_blank" rel="noopener"}。
+如对本隐私政策有疑问，请在
+[项目仓库](https://github.com/junian/markdown-office/issues){target="_blank" rel="noopener"}中提交 issue。

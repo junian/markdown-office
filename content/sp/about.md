@@ -86,5 +86,4 @@ Al usar la versión alojada, aceptas nuestra [Política de Privacidad](./privacy
 ## Contacto
 
 ¿Tienes preguntas, comentarios o quieres contribuir? ¡Nos encantaría saber de ti!
-Visita [Junian.dev](https://www.junian.dev/){target="_blank" rel="nofollow noopener noreferrer"} o revisa el
-repositorio para participar.
+Revisa el repositorio para participar.

@@ -48,5 +48,5 @@ halaman ini.
 
 ## Kontak
 
-Untuk pertanyaan tentang kebijakan privasi ini, kunjungi
-[Junian.dev](https://www.junian.dev/){target="_blank" rel="noopener"}.
+Untuk pertanyaan tentang kebijakan privasi ini, buka issue di
+[repositori proyek](https://github.com/junian/markdown-office/issues){target="_blank" rel="noopener"}.

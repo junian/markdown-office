@@ -7,7 +7,6 @@
 Write anything in Markdown — books, papers, resumes, reports, notes.
 
 [![Start Writing Now](https://img.shields.io/badge/Start_Writing_Now-2563eb?style=for-the-badge&logo=markdown&logoColor=white "Start Writing with Markdown")][app]
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black&style=for-the-badge "Buy me a Coffee")][coffee]
 
 [![Office with Markdown Banner](https://raw.githubusercontent.com/junian/markdown-office/master/public/og-image.png "Office with Markdown — Write anything in Markdown")][app]
 
@@ -158,13 +157,8 @@ pnpm run build
 This project is licensed under the [MIT](LICENSE) license. \
 See [ACKNOWLEDGMENTS](ACKNOWLEDGMENTS.md) for credits.
 
----
-
-Made with ☕ by [Junian.dev](https://www.junian.dev).
-
 [chrome]: <https://www.google.com/chrome/> "Download Google Chrome"
 [edge]: <https://www.microsoft.com/en-us/edge/> "Download Microsoft Edge"
 [pwa]: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
 [sw]: https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
 [app]: <https://withmarkdown.com/> "Write anything in Markdown"
-[coffee]: <https://www.junian.dev/coffee/> "Buy Junian.dev a Coffee"

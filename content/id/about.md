@@ -86,5 +86,4 @@ Dengan menggunakan versi yang di-hosting, Anda menyetujui [Kebijakan Privasi](./
 ## Hubungi Kami
 
 Punya pertanyaan, masukan, atau ingin berkontribusi? Kami ingin mendengar dari Anda!
-Kunjungi [Junian.dev](https://www.junian.dev/){target="_blank" rel="nofollow noopener noreferrer"} atau lihat
-repositori untuk ikut terlibat.
+Lihat repositori untuk ikut terlibat.
